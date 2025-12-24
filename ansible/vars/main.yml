@@ -1,6 +1,6 @@
 # User Management
 deploy_user: "deployer"
-ssh_public_key_path: "~/.ssh/id_rsa.pub"
+ssh_public_key_path: "{{ lookup('env', 'HOME') }}/.ssh/id_rsa.pub"
 
 # Security
 ssh_port: 22
